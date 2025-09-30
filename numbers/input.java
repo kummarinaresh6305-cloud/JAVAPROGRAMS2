@@ -1,0 +1,14 @@
+package numbers;
+import java.util.*;
+public class input {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		int c = sc.nextInt();
+		SumOfBigAndSmall sss = new SumOfBigAndSmall();
+		int z=sss.main(a, b, c);
+		System.out.print(z);
+	}
+}
